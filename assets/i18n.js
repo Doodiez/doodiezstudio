@@ -76,7 +76,15 @@
     'Client and study projects for food brands, a photo studio, cafés and gaming communities. Tap any piece to view it full size.': 'Projek pelanggan dan pengajian untuk jenama makanan, studio foto, kafe dan komuniti permainan. Tekan mana-mana hasil kerja untuk melihat saiz penuh.',
 
     // Projects page
-    'Apps and games I design and build myself. All three apps below are free, and their downloads and source code are on GitHub.': 'Aplikasi dan permainan yang saya reka dan bina sendiri. Ketiga-tiga aplikasi di bawah adalah percuma, dan muat turun serta kod sumbernya ada di GitHub.',
+    'Apps and games I design and build myself. All four apps below are free, and their downloads and source code are on GitHub.': 'Aplikasi dan permainan yang saya reka dan bina sendiri. Keempat-empat aplikasi di bawah adalah percuma, dan muat turun serta kod sumbernya ada di GitHub.',
+    // Daily Doozy
+    'Gacha dailies widget for Windows': 'Widget harian gacha untuk Windows',
+    "A tiny glass widget on your desktop that keeps track of your gacha dailies. Open the game, and today's box ticks itself.": 'Widget kaca kecil di desktop anda yang menjejak tugasan harian gacha anda. Buka permainan, dan kotak hari ini ditanda sendiri.',
+    "Pick each game's .exe once. When the game is running, that day counts as done, so there's nothing to remember to tick. Each game resets at its own hour with a live countdown, keeps a streak, and can send a reminder before reset if you haven't played yet.": 'Pilih fail .exe setiap permainan sekali sahaja. Apabila permainan sedang berjalan, hari itu dikira selesai, jadi tiada apa yang perlu diingat untuk ditanda. Setiap permainan ditetapkan semula pada jamnya sendiri dengan kiraan detik langsung, menyimpan rentetan hari, dan boleh menghantar peringatan sebelum ditetapkan semula jika anda belum bermain.',
+    "It sits on the desktop behind your windows like a Rainmeter skin, in dark or light glass. It's a single 3.5 MB file that works fully offline, with no account.": 'Ia duduk di desktop di belakang tetingkap anda seperti skin Rainmeter, dalam kaca gelap atau cerah. Ia hanya satu fail 3.5 MB yang berfungsi sepenuhnya di luar talian, tanpa akaun.',
+    'Click an icon to play': 'Klik ikon untuk bermain',
+    'Add a game in seconds': 'Tambah permainan dalam beberapa saat',
+    'Daily Doozy widget': 'Widget Daily Doozy',
     'Background remover for Windows': 'Pembuang latar belakang untuk Windows',
     'Drop in product photos and get clean, poster-ready transparent PNGs. It runs offline, on your own graphics card.': 'Masukkan foto produk dan dapatkan PNG lut sinar yang bersih, sedia untuk poster. Ia berfungsi tanpa internet, menggunakan kad grafik anda sendiri.',
     'Made for design work: clients send product photos with messy backgrounds, and every poster starts with cutting them out by hand. Syrion Cut does whole folders at once, then lets you fix edge colours, clean up haze, add sticker outlines and upscale small photos for print.': 'Dibina untuk kerja rekaan: pelanggan menghantar foto produk dengan latar belakang bersepah, dan setiap poster bermula dengan memotongnya secara manual. Syrion Cut memproses seluruh folder sekaligus, kemudian membolehkan anda membaiki warna tepi, membuang kabus, menambah garisan pelekat dan membesarkan foto kecil untuk cetakan.',

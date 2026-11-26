@@ -394,7 +394,7 @@ nav.main{margin-right:16px}
 .quick-btn.wa svg{color:#25D366}
 @media (max-width:900px){.quick{margin-top:32px}}
 @media (min-width:901px){
-  .proj-teaser{grid-template-columns:repeat(3,1fr)}
+  .proj-teaser{grid-template-columns:repeat(2,1fr)}
   .proj-shots:has(> :nth-child(2):last-child){grid-template-columns:repeat(2,1fr)}
 }
 /* Phones: header fits logo + three 44px buttons */
@@ -429,3 +429,6 @@ nav.main{margin-right:16px}
 @media (hover:hover) and (pointer:fine){.cats:hover .cat h3{color:var(--graphite)}.cats .cat:hover h3{color:var(--ink)}}
 @media (prefers-reduced-motion:reduce){.peek{display:none}}
 @media (prefers-reduced-motion:reduce){.wordmark{opacity:1;transform:none}}
+/* Home: four app cards, 2 across on small laptops, 4 on wide screens */
+@media (min-width:901px){.proj-teaser{grid-template-columns:repeat(2,minmax(0,1fr))}.proj-teaser .cap{flex-direction:column;gap:0}.proj-teaser .cap span{text-align:left;white-space:normal}}
+@media (min-width:1100px){.proj-teaser{grid-template-columns:repeat(4,minmax(0,1fr))}}
